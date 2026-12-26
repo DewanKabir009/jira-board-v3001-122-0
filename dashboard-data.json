@@ -4,8 +4,8 @@
   "dashboardVersion": "v1.10.6",
   "siteUrl": "https://golfnow.atlassian.net",
   "jql": "fixVersion = \"v3001.122.0\" ORDER BY updated DESC",
-  "pulledAt": "2026-12-26T20:54:07.412Z",
-  "pulledAtDisplay": "Dec 26, 2026, 3:54 PM",
+  "pulledAt": "2026-12-26T20:59:10.846Z",
+  "pulledAtDisplay": "Dec 26, 2026, 3:59 PM",
   "total": 33,
   "issues": [
     {
@@ -2856,10 +2856,10 @@
     }
   ],
   "pullDiff": {
-    "previousPulledAt": "2026-12-26T20:49:04.194Z",
-    "previousPulledAtDisplay": "Dec 26, 2026, 3:49 PM",
-    "currentPulledAt": "2026-12-26T20:54:07.412Z",
-    "currentPulledAtDisplay": "Dec 26, 2026, 3:54 PM",
+    "previousPulledAt": "2026-12-26T20:54:07.412Z",
+    "previousPulledAtDisplay": "Dec 26, 2026, 3:54 PM",
+    "currentPulledAt": "2026-12-26T20:59:10.846Z",
+    "currentPulledAtDisplay": "Dec 26, 2026, 3:59 PM",
     "isBaseline": false,
     "added": [],
     "removed": [],
@@ -2867,6 +2867,17 @@
     "statusChanges": []
   },
   "pullHistory": [
+    {
+      "previousPulledAt": "2026-12-26T20:54:07.412Z",
+      "previousPulledAtDisplay": "Dec 26, 2026, 3:54 PM",
+      "currentPulledAt": "2026-12-26T20:59:10.846Z",
+      "currentPulledAtDisplay": "Dec 26, 2026, 3:59 PM",
+      "isBaseline": false,
+      "added": [],
+      "removed": [],
+      "updated": [],
+      "statusChanges": []
+    },
     {
       "previousPulledAt": "2026-12-26T20:49:04.194Z",
       "previousPulledAtDisplay": "Dec 26, 2026, 3:49 PM",
@@ -4698,17 +4709,6 @@
       "previousPulledAtDisplay": "Dec 25, 2026, 6:05 PM",
       "currentPulledAt": "2026-12-25T23:10:26.400Z",
       "currentPulledAtDisplay": "Dec 25, 2026, 6:10 PM",
-      "isBaseline": false,
-      "added": [],
-      "removed": [],
-      "updated": [],
-      "statusChanges": []
-    },
-    {
-      "previousPulledAt": "2026-12-25T23:00:19.841Z",
-      "previousPulledAtDisplay": "Dec 25, 2026, 6:00 PM",
-      "currentPulledAt": "2026-12-25T23:05:23.040Z",
-      "currentPulledAtDisplay": "Dec 25, 2026, 6:05 PM",
       "isBaseline": false,
       "added": [],
       "removed": [],
